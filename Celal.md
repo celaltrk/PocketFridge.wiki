@@ -6,3 +6,5 @@ I have created a sitemap for UI elements and have done some of the designs of th
 I also started to learn android app development via Android Studio.
 18 April:
 I have completed the menu and navigation screens, what are all recipes, zero wastage, fridge, shopping list, and settings. Took me 2 hours.
+25 April:
+I implemented the fridge fragment and the AddFoodActivity. I designed the UI and implemented some logic regarding the UI. Took me 6 hours.
