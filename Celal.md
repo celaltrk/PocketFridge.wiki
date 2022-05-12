@@ -13,3 +13,5 @@ I implemented the shopping list fragment and AddShoppingList activity. I added t
 I have done all recipes and zero wastage pages created settings, done notifications, done dynamic sizing of the lists, fixed some bugs related to the UI and databases, and completed the program except some easy details. I think all of these must took me about 12-15 hours.
 10 May (last week):
 I cleaned and commented the code, fixed some subtle bugs (auto-add was assigning the date to today). The project is finished. Took me 2-4 hours.
+I presented the demo.
+I wrote the Detailed Design Report, took me 3 hours.
